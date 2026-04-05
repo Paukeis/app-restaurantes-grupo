@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Restaurantes del Grupo",
+    "slug": "restaurantes-grupo",
+    "scheme": "restaurantesgrupo",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#f7f0e8"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#f7f0e8"
+      }
+    }
+  }
+}
